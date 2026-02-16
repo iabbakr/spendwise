@@ -39,3 +39,10 @@ yarn-error.*
 .vercel
 
 .env
+
+
+
+# Replit / Build artifacts
+static-build/
+.replit
+replit.nix

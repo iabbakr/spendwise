@@ -1,4 +1,3 @@
-import { QueryClientProvider } from "@tanstack/react-query";
 import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import React, { useEffect } from "react";
@@ -11,9 +10,8 @@ import {
   DMSans_600SemiBold,
   DMSans_700Bold,
 } from "@expo-google-fonts/dm-sans";
-import { ErrorBoundary } from "@/components/ErrorBoundary";
-import { queryClient } from "@/lib/query-client";
-import { useTransactionsStore } from "@/lib/transactions-store";
+import { ErrorBoundary } from "../components/ErrorBoundary"; // Updated path
+import { useTransactionsStore } from "../lib/transactions-store"; // Updated path
 
 SplashScreen.preventAutoHideAsync();
 
@@ -59,14 +57,12 @@ export default function RootLayout() {
 
   return (
     <ErrorBoundary>
-      <QueryClientProvider client={queryClient}>
-        <GestureHandlerRootView>
+        <GestureHandlerRootView style={{ flex: 1 }}>
           <KeyboardProvider>
             <StoreInitializer />
             <RootLayoutNav />
           </KeyboardProvider>
         </GestureHandlerRootView>
-      </QueryClientProvider>
     </ErrorBoundary>
   );
 }

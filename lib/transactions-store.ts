@@ -36,15 +36,19 @@ export const useTransactionsStore = create<TransactionsState>((set, get) => ({
     }
   },
 
-  addTransaction: (tx) => {
-    const newTx: Transaction = {
-      ...tx,
-      id: Date.now().toString() + Math.random().toString(36).substr(2, 9),
-    };
-    const updated = [newTx, ...get().transactions];
-    set({ transactions: updated });
-    AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
-  },
+  addTransaction: async (tx) => { 
+  const newTx: Transaction = {
+    ...tx,
+    id: Date.now().toString() + Math.random().toString(36).substr(2, 9),
+  };
+  const updated = [newTx, ...get().transactions];
+  set({ transactions: updated });
+  try {
+    await AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+  } catch (e) {
+    console.error("Failed to save transaction", e);
+  }
+},
 
   getTransaction: (id) => {
     return get().transactions.find((t) => t.id === id);

@@ -6,7 +6,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -45.5,
     merchant: "Whole Foods",
     category: "Groceries",
-    date: "2024-02-10",
+    date: "2026-02-20",
     status: "completed",
   },
   {
@@ -14,7 +14,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -120.0,
     merchant: "Shell Gas Station",
     category: "Transportation",
-    date: "2024-02-09",
+    date: "2026-02-19",
     status: "completed",
   },
   {
@@ -22,7 +22,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -32.99,
     merchant: "Netflix",
     category: "Entertainment",
-    date: "2024-02-08",
+    date: "2026-02-18",
     status: "completed",
   },
   {
@@ -30,7 +30,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -85.0,
     merchant: "Olive Garden",
     category: "Dining",
-    date: "2024-02-07",
+    date: "2026-02-17",
     status: "completed",
   },
   {
@@ -38,7 +38,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -250.0,
     merchant: "CVS Pharmacy",
     category: "Healthcare",
-    date: "2024-02-06",
+    date: "2026-02-16",
     status: "completed",
   },
   {
@@ -46,7 +46,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -67.49,
     merchant: "Target",
     category: "Shopping",
-    date: "2024-02-05",
+    date: "2026-02-15",
     status: "completed",
   },
   {
@@ -54,7 +54,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -22.3,
     merchant: "Trader Joe's",
     category: "Groceries",
-    date: "2024-02-04",
+    date: "2026-02-14",
     status: "completed",
   },
   {
@@ -62,7 +62,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -55.0,
     merchant: "Uber",
     category: "Transportation",
-    date: "2024-02-03",
+    date: "2026-02-13",
     status: "pending",
   },
   {
@@ -70,7 +70,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -18.75,
     merchant: "Chipotle",
     category: "Dining",
-    date: "2024-02-02",
+    date: "2026-02-12",
     status: "completed",
   },
   {
@@ -78,7 +78,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -14.99,
     merchant: "Spotify",
     category: "Entertainment",
-    date: "2024-02-01",
+    date: "2026-02-11",
     status: "completed",
   },
   {
@@ -86,7 +86,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -92.0,
     merchant: "Costco",
     category: "Groceries",
-    date: "2024-01-31",
+    date: "2026-01-10",
     status: "completed",
   },
   {
@@ -94,7 +94,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -35.0,
     merchant: "Lyft",
     category: "Transportation",
-    date: "2024-01-30",
+    date: "2026-01-09",
     status: "completed",
   },
   {
@@ -102,7 +102,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -145.0,
     merchant: "Nike Store",
     category: "Shopping",
-    date: "2024-01-29",
+    date: "2026-01-08",
     status: "completed",
   },
   {
@@ -110,7 +110,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -42.5,
     merchant: "Sushi Palace",
     category: "Dining",
-    date: "2024-01-28",
+    date: "2026-01-07",
     status: "completed",
   },
   {
@@ -118,7 +118,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -75.0,
     merchant: "Dr. Smith Clinic",
     category: "Healthcare",
-    date: "2024-01-27",
+    date: "2026-01-06",
     status: "completed",
   },
   {
@@ -126,7 +126,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -29.99,
     merchant: "Amazon",
     category: "Shopping",
-    date: "2024-01-26",
+    date: "2026-01-05",
     status: "completed",
   },
   {
@@ -134,7 +134,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -110.0,
     merchant: "Whole Foods",
     category: "Groceries",
-    date: "2024-01-25",
+    date: "2026-01-04",
     status: "completed",
   },
   {
@@ -142,7 +142,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -65.0,
     merchant: "AMC Theaters",
     category: "Entertainment",
-    date: "2024-01-24",
+    date: "2026-01-03",
     status: "completed",
   },
   {
@@ -150,7 +150,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -38.0,
     merchant: "BP Gas Station",
     category: "Transportation",
-    date: "2024-01-23",
+    date: "2026-01-02",
     status: "pending",
   },
   {
@@ -158,7 +158,7 @@ export const MOCK_TRANSACTIONS: Transaction[] = [
     amount: -28.5,
     merchant: "Panera Bread",
     category: "Dining",
-    date: "2024-01-22",
+    date: "2026-01-01",
     status: "completed",
   },
 ];
