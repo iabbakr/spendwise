@@ -1,0 +1,286 @@
+
+
+
+Dear Candidate,
+
+
+
+Thank you once again for your interest in joining Softnet Limited and 
+
+for taking the time to speak with us.
+
+
+
+As discussed, the next step in our selection process is a short 
+
+assessment designed to test your approach to building a 
+
+production-quality React Native application. This exercise reflects the 
+
+type of work you would be handling in this role, particularly within a 
+
+FinTech context.
+
+
+
+Please find the assessment details attached.
+
+
+
+Project: Expense Tracker Mini-App
+
+Deadline: Monday, March 16, 2026
+
+Time: On or before 5:00 PM (WAT)
+
+
+
+We are primarily interested in understanding your development process, 
+
+code structure, and decision-making. Clean architecture, thoughtful 
+
+UI/UX, and proper state management will be key evaluation factors.
+
+
+
+Kindly submit your work as a public GitHub repository link, including a 
+
+README file with setup instructions and any relevant notes about your 
+
+approach.
+
+
+
+If you have any clarifying questions while working on the assessment, 
+
+please feel free to reach out.
+
+
+
+We look forward to reviewing your submission and seeing what you build.
+
+
+
+Warm regards,
+
+Debby
+
+For Softnet Limited.   React Native Developer Coding Assessment
+
+Introduction
+
+Thank you for your interest in joining Softnet Limited. We’re excited to see what
+
+you can build. This assessment is designed to evaluate your ability to create
+
+production-quality React Native applications, particularly within a FinTech
+
+context. Think clean architecture, intuitive flows, and interfaces users can trust
+
+with their money.
+
+What We're Looking For:
+
+We want to see how you think.
+
+This exercise mirrors the kind of work you’d be doing with us, building intuitive,
+
+high-performance financial interfaces that feel reliable, responsive, and
+
+thoughtfully crafted. We’re less concerned about pixel perfect implementation
+
+and more interested in:
+
+a) How you structure your code.
+
+b) How you make decisions.
+
+c) How you handle state and data.
+
+d) How you think about user experience.
+
+Time Commitment:
+
+We respect your time. This is not about building a full-scale production system.
+
+It’s about demonstrating your approach, code quality, and problem-solving
+
+ability. Clarity > complexity.
+
+Criteria for Evaluation:
+
+I. II. III. IV. V. Clean, maintainable, and well-organized code
+
+Proper use of React Native and TypeScript best practices
+
+Thoughtful UI/UX that feels native to mobile platforms
+
+Effective state management and data handling
+
+Clear documentation and setup instructions
+
+Submission Guidelines:
+
+i. ii. Provide a public GitHub repository link.
+
+Include a README with setup instructions and any notes about your
+
+approach.
+
+iii. Feel free to reach out if you have any clarifying questions.
+
+We're excited to see what you build. Good luck!PROJECT: Expense Tracker Mini-App
+
+Due date: Monday 16, 2026.
+
+Time: On or before 5:00pm (WAT)
+
+Core Requirements:
+
+A. Transaction List Screen
+
+1. 2. 4. 5. Display a list of mock transactions (provided below)
+
+Show transaction amount, merchant name, category, date
+
+3. Implement pull-to-refresh
+
+Add filtering by category (dropdown/chips)
+
+Include search functionality by merchant name
+
+B. Transaction Detail Screen
+
+1. Navigate from list to detail view
+
+2. Display full transaction information
+
+C. Add Transaction Screen
+
+1. 3. 4. Form with validation (amount, merchant, category, date)
+
+2. Category picker
+
+Handle form submission and add to local state
+
+Form should feel native (proper keyboard types, date pickers)
+
+D. Technical Requirements:
+
+1. TypeScript (required)
+
+2. 3. 4. 6. State management of your choice (Context, Redux, Zustand, etc.)
+
+Proper navigation setup (React Navigation)
+
+Responsive design for different screen sizes
+
+5. Basic error handling
+
+Clean folder structure and code organization
+
+Sample data
+
+{
+
+"transactions"
+
+{
+
+: [
+
+"id"
+
+:
+
+"1"
+
+,
+
+"amount"
+
+: -45.50,
+
+"merchant"
+
+:
+
+"Whole Foods"
+
+,
+
+"category
+
+"
+
+:
+
+"Groceries"
+
+,"date"
+
+:
+
+"status"
+
+:
+
+"2024-02-10"
+
+,
+
+"completed"
+
+},
+
+{
+
+"id"
+
+:
+
+"2"
+
+,
+
+"amount"
+
+: -120.00,
+
+"merchant"
+
+:
+
+"Shell Gas Station"
+
+,
+
+"category
+
+"
+
+:
+
+"Transportation"
+
+,
+
+"date"
+
+:
+
+"2024-02-09"
+
+,
+
+"status"
+
+:
+
+"completed"
+
+}
+
+// ... provide 15-20 total transactions across categories:
+
+// Groceries, Transportation, Dining, Entertainment, Healthcare, Shopping,
