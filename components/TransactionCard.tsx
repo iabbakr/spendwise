@@ -26,7 +26,8 @@ export default function TransactionCard({
   const categoryColor =
     Colors.categoryColors[transaction.category] || Colors.primary;
 
-  const formattedAmount = `${transaction.amount < 0 ? "-" : "+"}$${Math.abs(transaction.amount).toFixed(2)}`;
+  const absAmount = Math.abs(transaction.amount);
+  const formattedAmount = `${transaction.amount < 0 ? "-" : "+"}${"\u20A6"}${absAmount.toLocaleString("en-NG", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
   const formattedDate = new Date(
     transaction.date + "T00:00:00",
   ).toLocaleDateString("en-US", {

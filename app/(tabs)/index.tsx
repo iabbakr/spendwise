@@ -12,7 +12,7 @@ import { router } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
 import Colors from "@/constants/colors";
-import { useTransactions } from "@/lib/transactions-context";
+import { useTransactionsStore, useTotalSpent } from "@/lib/transactions-store";
 import { CATEGORIES, Category } from "@/lib/types";
 import TransactionCard from "@/components/TransactionCard";
 import CategoryChip from "@/components/CategoryChip";
@@ -21,12 +21,11 @@ import SummaryCard from "@/components/SummaryCard";
 
 export default function TransactionsScreen() {
   const insets = useSafeAreaInsets();
-  const {
-    transactions,
-    isLoading,
-    refreshTransactions,
-    totalSpent,
-  } = useTransactions();
+  const transactions = useTransactionsStore((s) => s.transactions);
+  const isLoading = useTransactionsStore((s) => s.isLoading);
+  const refreshTransactions = useTransactionsStore((s) => s.refreshTransactions);
+  const totalSpent = useTotalSpent();
+
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<Category | null>(
     null,

@@ -11,7 +11,7 @@ import { useLocalSearchParams, router, Stack } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
 import Colors from "@/constants/colors";
-import { useTransactions } from "@/lib/transactions-context";
+import { useTransactionsStore } from "@/lib/transactions-store";
 import { Category } from "@/lib/types";
 
 const CATEGORY_ICONS: Record<Category, keyof typeof Ionicons.glyphMap> = {
@@ -26,7 +26,7 @@ const CATEGORY_ICONS: Record<Category, keyof typeof Ionicons.glyphMap> = {
 export default function TransactionDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const insets = useSafeAreaInsets();
-  const { getTransaction } = useTransactions();
+  const getTransaction = useTransactionsStore((s) => s.getTransaction);
 
   const transaction = getTransaction(id);
 
@@ -56,7 +56,8 @@ export default function TransactionDetailScreen() {
   const iconName = CATEGORY_ICONS[transaction.category] || "cash";
   const categoryColor =
     Colors.categoryColors[transaction.category] || Colors.primary;
-  const formattedAmount = `$${Math.abs(transaction.amount).toFixed(2)}`;
+  const absAmount = Math.abs(transaction.amount);
+  const formattedAmount = `${"\u20A6"}${absAmount.toLocaleString("en-NG", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
   const formattedDate = new Date(
     transaction.date + "T00:00:00",
   ).toLocaleDateString("en-US", {

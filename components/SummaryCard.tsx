@@ -20,7 +20,7 @@ export default function SummaryCard({
         </View>
         <Text style={styles.label}>Total Spent</Text>
       </View>
-      <Text style={styles.amount}>${totalSpent.toFixed(2)}</Text>
+      <Text style={styles.amount}>{"\u20A6"}{totalSpent.toLocaleString("en-NG", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</Text>
       <Text style={styles.count}>
         {transactionCount} transaction{transactionCount !== 1 ? "s" : ""}
       </Text>

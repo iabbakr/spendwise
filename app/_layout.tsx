@@ -13,7 +13,7 @@ import {
 } from "@expo-google-fonts/dm-sans";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { queryClient } from "@/lib/query-client";
-import { TransactionsProvider } from "@/lib/transactions-context";
+import { useTransactionsStore } from "@/lib/transactions-store";
 
 SplashScreen.preventAutoHideAsync();
 
@@ -27,6 +27,16 @@ function RootLayoutNav() {
       />
     </Stack>
   );
+}
+
+function StoreInitializer() {
+  const loadTransactions = useTransactionsStore((s) => s.loadTransactions);
+
+  useEffect(() => {
+    loadTransactions();
+  }, [loadTransactions]);
+
+  return null;
 }
 
 export default function RootLayout() {
@@ -50,13 +60,12 @@ export default function RootLayout() {
   return (
     <ErrorBoundary>
       <QueryClientProvider client={queryClient}>
-        <TransactionsProvider>
-          <GestureHandlerRootView>
-            <KeyboardProvider>
-              <RootLayoutNav />
-            </KeyboardProvider>
-          </GestureHandlerRootView>
-        </TransactionsProvider>
+        <GestureHandlerRootView>
+          <KeyboardProvider>
+            <StoreInitializer />
+            <RootLayoutNav />
+          </KeyboardProvider>
+        </GestureHandlerRootView>
       </QueryClientProvider>
     </ErrorBoundary>
   );

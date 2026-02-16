@@ -14,12 +14,12 @@ import { Ionicons } from "@expo/vector-icons";
 import * as Haptics from "expo-haptics";
 import { KeyboardAwareScrollViewCompat } from "@/components/KeyboardAwareScrollViewCompat";
 import Colors from "@/constants/colors";
-import { useTransactions } from "@/lib/transactions-context";
+import { useTransactionsStore } from "@/lib/transactions-store";
 import { CATEGORIES, Category, TransactionStatus } from "@/lib/types";
 
 export default function AddTransactionScreen() {
   const insets = useSafeAreaInsets();
-  const { addTransaction } = useTransactions();
+  const addTransaction = useTransactionsStore((s) => s.addTransaction);
 
   const [amount, setAmount] = useState("");
   const [merchant, setMerchant] = useState("");
@@ -108,7 +108,7 @@ export default function AddTransactionScreen() {
         bottomOffset={60}
       >
         <View style={styles.amountSection}>
-          <Text style={styles.currencySign}>$</Text>
+          <Text style={styles.currencySign}>{"\u20A6"}</Text>
           <TextInput
             style={styles.amountInput}
             value={amount}
@@ -150,7 +150,7 @@ export default function AddTransactionScreen() {
                   setErrors((prev) => ({ ...prev, merchant: "" }));
                 }
               }}
-              placeholder="e.g. Whole Foods"
+              placeholder="e.g. Shoprite"
               placeholderTextColor={Colors.textTertiary}
               autoCapitalize="words"
               returnKeyType="next"
